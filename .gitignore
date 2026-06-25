@@ -1,0 +1,90 @@
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# =========================
+# VIRTUAL ENV
+# =========================
+venv/
+myvenv/
+env/
+.venv/
+
+# =========================
+# MODELS (VERY IMPORTANT)
+# =========================
+models/*
+!models/.gitkeep
+*.pth
+*.pt
+*.bin
+*.h5
+*.joblib
+*.pkl
+
+# =========================
+# DATASETS (OPTIONAL)
+# =========================
+data/
+*.csv
+models/**/*.json
+data/**/*.json
+
+# =========================
+# TEMP FILES
+# =========================
+temp/
+*.wav
+*.jpg
+*.png
+
+# =========================
+# LOGS
+# =========================
+*.log
+
+# =========================
+# IDE FILES
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# NODE (if using React)
+# =========================
+node_modules/
+dist/
+build/
+
+# =========================
+# ENV FILES
+# =========================
+.env
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# TORCHSERVE / ML SERVICE
+# =========================
+ml-service/model-store/
+ml-service/placeholder.pt
+ml-service/logs/
+ml-service/.venv/
+
+# =========================
+# CACHES / JUNK
+# =========================
+.cache/
+.puppeteer-cache/
+**/.puppeteer-cache/
+**/chrome-headless-shell/
+**/.local-chromium/

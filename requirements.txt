@@ -1,0 +1,41 @@
+# Core
+numpy
+pandas
+scikit-learn
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+
+# NLP (Transformers)
+transformers
+datasets
+sentencepiece
+
+# Computer Vision
+opencv-python
+Pillow
+
+# Audio Processing
+librosa
+soundfile
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Backend API
+fastapi
+uvicorn
+
+# Frontend Dashboard
+streamlit
+
+# Utilities
+tqdm
+requests
+
+# Optional (for better performance / experiments)
+accelerate
